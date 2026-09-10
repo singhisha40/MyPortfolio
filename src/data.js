@@ -45,14 +45,14 @@ export const projects = [
     github: 'https://github.com/singhisha40/GPT-Project',
     live: 'https://gpt-project-green.vercel.app/',
   },
-  // {
-  //   num: '03',
-  //   title: 'StockCheck',
-  //   desc: 'A Full-Stack trading platform with portfolio tracking, holdings management, and order processing functionalities through interactive dashboard workflows.',
-  //   stack: ['React', 'Node.js', 'Express.js', 'MongoDB', 'Material UI', 'Chart.js'],
-  //   github: 'https://github.com/singhisha40/StockCheck',
-  //   live: 'link',
-  // },
+  {
+    num: '03',
+    title: 'AstraShell',
+    desc: 'AstraShell is a command-line shell implemented in Node.js. It features a custom tokenizer/parser, external process execution, Unix-style pipelines, file descriptor redirection, background job control, persistent command history, shell variables, and context-aware tab completion. The project focuses on process management, stream-based I/O, command parsing, and shell architecture.',
+    stack: ['JavaScript', 'Node.js', 'POSIX Shell Concepts', 'REPL'],
+    github: 'https://github.com/singhisha40/astrashell',
+    npm: 'https://www.npmjs.com/package/astrashell',
+  },
   // {
   //   num: '04',
   //   title: 'ReachOut',
