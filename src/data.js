@@ -51,7 +51,7 @@ export const projects = [
     desc: 'AstraShell is a command-line shell implemented in Node.js. It features a custom tokenizer/parser, external process execution, Unix-style pipelines, file descriptor redirection, background job control, persistent command history, shell variables, and context-aware tab completion. The project focuses on process management, stream-based I/O, command parsing, and shell architecture.',
     stack: ['JavaScript', 'Node.js', 'POSIX Shell Concepts', 'REPL'],
     github: 'https://github.com/singhisha40/astrashell',
-    npm: 'https://www.npmjs.com/package/astrashell',
+    live: 'https://www.npmjs.com/package/astrashell',
   },
   // {
   //   num: '04',
