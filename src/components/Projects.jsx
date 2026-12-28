@@ -20,7 +20,6 @@ export default function Projects() {
             <div className={styles.links}>
               {p.github && <a className={styles.link} href={p.github} target="_blank" rel="noreferrer">GitHub ↗</a>}
               {p.live   && <a className={styles.link} href={p.live}   target="_blank" rel="noreferrer">Live ↗</a>}
-              {!p.live  && p.github && <span className={styles.wip}>API only</span>}
             </div>
           </div>
         ))}
