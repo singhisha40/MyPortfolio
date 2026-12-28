@@ -7,7 +7,7 @@ const links = [
   { label: personal.github.replace('https://',  ''), href: personal.github,         ext: 'GitHub ↗' },
   { label: personal.linkedin.replace('https://', ''), href: personal.linkedin,      ext: 'LinkedIn ↗' },
   { label: 'Resume.pdf',                         href: personal.resume,             ext: 'Download ↗' },
-]
+].filter((l) => l.href)
 
 export default function Contact() {
   const ref = useFadeIn()
